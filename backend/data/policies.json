@@ -1,0 +1,22 @@
+{
+ "cedar": {"name": "Cedar Ridge Mechanical LLC", "trade": "Commercial plumbing",
+  "gl": {"each_occurrence": 1000000, "general_aggregate": 2000000, "products_aggregate": 2000000, "personal_injury": 1000000,
+         "ai_ongoing": true, "ai_completed": false, "waiver": true, "primary": true, "per_project": true},
+  "auto": {"csl": 1000000, "waiver": null},
+  "wc": {"statutory": true, "el_each_accident": 1000000, "waiver": false},
+  "umbrella": {"each_occurrence": 2000000},
+  "general": {"notice_days": null, "am_best": "A X"}},
+ "northlight": {"name": "Northlight Data Consulting Inc", "trade": "IT consulting",
+  "gl": {"each_occurrence": 1000000, "general_aggregate": 2000000, "products_aggregate": 2000000, "personal_injury": 1000000,
+         "ai_ongoing": true, "ai_completed": false, "waiver": true, "primary": null, "per_project": false},
+  "wc": {"statutory": true, "el_each_accident": 500000, "waiver": true},
+  "professional": {"each_claim": 2000000}, "cyber": {"each_claim": 1000000},
+  "general": {"notice_days": null, "am_best": "A- IX"}},
+ "brightway": {"name": "Brightway Janitorial Co", "trade": "Commercial cleaning",
+  "gl": {"each_occurrence": 1000000, "general_aggregate": 2000000, "products_aggregate": 2000000, "personal_injury": 1000000,
+         "ai_ongoing": true, "ai_completed": true, "waiver": true, "primary": true, "per_project": false},
+  "auto": {"csl": 1000000, "waiver": true},
+  "wc": {"statutory": true, "el_each_accident": 1000000, "waiver": true},
+  "umbrella": {"each_occurrence": 5000000},
+  "general": {"notice_days": 30, "am_best": "A+ XV"}}
+}
