@@ -8,3 +8,4 @@ backend/data/cache/
 backend/data/corrections.jsonl
 frontend/test-results/
 frontend/playwright-report/
+takes/

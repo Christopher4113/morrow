@@ -1,0 +1,60 @@
+<!doctype html>
+<meta charset="utf-8">
+<style>
+  @font-face { font-family: Geist; src: url(../../frontend/node_modules/@fontsource-variable/geist/files/geist-latin-wght-normal.woff2); font-weight: 100 900; }
+  * { box-sizing: border-box; margin: 0; }
+  body { font-family: Geist, system-ui, sans-serif; background: #1f473b; color: #fff; }
+  section { display: none; width: 1920px; height: 1080px; padding: 0 200px; flex-direction: column; justify-content: center; }
+  section:target { display: flex; }
+  .eyebrow { font-size: 24px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: #cddbc8; margin-bottom: 32px; }
+  h1 { font-size: 92px; line-height: 1.08; letter-spacing: -.03em; font-weight: 700; }
+  p { font-size: 40px; line-height: 1.4; color: #dfe8dc; margin-top: 40px; }
+  ol, ul { list-style: none; padding: 0; margin-top: 56px; display: grid; gap: 28px; }
+  li { font-size: 42px; line-height: 1.3; font-weight: 600; }
+  li span { font-weight: 400; color: #cddbc8; }
+  ol { counter-reset: n; }
+  ol li { counter-increment: n; display: flex; gap: 28px; align-items: center; }
+  ol li::before { content: counter(n); flex: none; width: 68px; height: 68px; border-radius: 16px; background: #cddbc8; color: #1f473b; display: grid; place-items: center; font-size: 34px; }
+  ul li { border-top: 1px solid #ffffff33; padding-top: 28px; }
+  .small h1 { font-size: 72px; }
+</style>
+<section id="intro">
+  <div class="eyebrow">Unofficial prototype for Morrow</div>
+  <h1>While playtesting your application form, I found three problems.</h1>
+  <p>So I rebuilt those steps and fixed them.</p>
+</section>
+<section id="bridge">
+  <div class="eyebrow">Then I built something new</div>
+  <h1>A first pass for your contract reviews.</h1>
+  <p>You offer clients a free review within one business day. This gives your advisors a head start.</p>
+</section>
+<section id="how" class="small">
+  <div class="eyebrow">How it works</div>
+  <h1>AI reads. Plain code decides.</h1>
+  <ol>
+    <li><div>AI pulls out each requirement <span>with its exact quote</span></div></li>
+    <li><div>Every quote is checked against the contract <span>or held back</span></div></li>
+    <li><div>Plain code compares it with the policy <span>so the math is repeatable</span></div></li>
+    <li><div>An advisor gets whatever is unclear <span>with the reason why</span></div></li>
+  </ol>
+</section>
+<section id="benefits" class="small">
+  <div class="eyebrow">What this could do for Morrow</div>
+  <h1>A head start on every review.</h1>
+  <ul>
+    <li>Advisors start from a marked-up draft <span>instead of a blank page</span></li>
+    <li>Clients see their gaps before they sign <span>not after a claim</span></li>
+    <li>Each gap becomes a carrier request <span>ready to check and send</span></li>
+    <li>Advisor corrections become test cases <span>to improve it safely</span></li>
+  </ul>
+</section>
+<section id="vision">
+  <div class="eyebrow">Where it fits</div>
+  <h1>You're building an AI-native brokerage.</h1>
+  <p>This is one piece of it: software reads the requirements and does the legwork, and your advisors make the hard calls.</p>
+</section>
+<section id="end">
+  <div class="eyebrow">Christopher Lam</div>
+  <h1>This is a prototype. I'd love to build the real thing with you.</h1>
+  <p>Flesh it out, make it production-ready, and integrate it into Morrow.</p>
+</section>
